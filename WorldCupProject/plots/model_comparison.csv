@@ -1,0 +1,4 @@
+,MSE,R2
+Regresión Lineal,0.6922,0.0716
+Árbol de Decisión,0.6923,0.0714
+Random Forest,0.7284,0.0231

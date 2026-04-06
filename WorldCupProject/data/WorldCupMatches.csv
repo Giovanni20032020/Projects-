@@ -1,0 +1,65 @@
+﻿equipo_a,equipo_b,goles_equipo_a,goles_equipo_b,torneo,fase,goleadores_equipo_a,goleadores_equipo_b,fecha_partido
+Qatar,Ecuador,0,2,COPA MUNDIAL,Fecha 1,,16' E. Valencia (pen.); 31' E. Valencia;,20-11-2022
+Inglaterra,Iran,6,2,COPA MUNDIAL,Fecha 1,35' J. Bellingham; 43' B. Saka; 45(+1)' R. Sterling; 62' B. Saka; 71' M. Rashford; 90' J. Grealish;,65' M. Taremi; 90(+13)' M. Taremi (pen.);,21-11-2022
+Senegal,Paises Bajos,0,2,COPA MUNDIAL,Fecha 1,,84' C. Gakpo; 90(+9)' D. Klaassen;,21-11-2022
+USA,Gales,1,1,COPA MUNDIAL,Fecha 1,36' T. Weah;,82' G. Bale (pen.);,21-11-2022
+Argentina,Arabia Saudita,1,2,COPA MUNDIAL,Fecha 1,10' L. Messi (pen.);,48' S. Al-Shehri; 53' S.Al Dawsari;,22-11-2022
+Dinamarca,Tunez,0,0,COPA MUNDIAL,Fecha 1,,,22-11-2022
+Mexico,Polonia,0,0,COPA MUNDIAL,Fecha 1,,,22-11-2022
+Francia,Australia,4,1,COPA MUNDIAL,Fecha 1,27' A. Rabiot; 32' O. Giroud; 68' K. Mbappe; 71' O. Giroud;,9' C. Goodwin;,22-11-2022
+Marruecos,Croacia,0,0,COPA MUNDIAL,Fecha 1,,,23-11-2022
+Alemania,Japon,1,2,COPA MUNDIAL,Fecha 1,33' I. Gundogan (pen.);,75' R. Doan; 83' T. Asano;,23-11-2022
+España,Costa Rica,7,0,COPA MUNDIAL,Fecha 1,11' D. Olmo; 21' M. Asensio; 31' F. Torres (pen.); 54' F. Torres; 74' Gavi; 90' C. Soler; 90(+2)' A. Morata;,,23-11-2022
+Belgica,Canada,1,0,COPA MUNDIAL,Fecha 1,44' M. Batshuayi;,,23-11-2022
+Suiza,Camerun,1,0,COPA MUNDIAL,Fecha 1,48' B. Embolo;,,24-11-2022
+Uruguay,Corea del Sur,0,0,COPA MUNDIAL,Fecha 1,,,24-11-2022
+Portugal,Ghana,3,2,COPA MUNDIAL,Fecha 1,65' C. Ronaldo (pen.); 78' J. Felix; 80' R. Leao;,73' A. Ayew; 89' O. Bukari;,24-11-2022
+Brasil,Serbia,2,0,COPA MUNDIAL,Fecha 1,62' Richarlison; 73' Richarlison;,,24-11-2022
+Gales,Iran,0,2,COPA MUNDIAL,Fecha 2,,90(+8)' R. Cheshmi; 90(+11)' R. Rezaeian;,25-11-2022
+Qatar,Senegal,1,3,COPA MUNDIAL,Fecha 2,78' M. Muntari;,41' B. Dia; 48' F. Diedhiou; 84' A.B. Dieng;,25-11-2022
+Paises Bajos,Ecuador,1,1,COPA MUNDIAL,Fecha 2,6' C. Gakpo;,49' E. Valencia;,25-11-2022
+Inglaterra,USA,0,0,COPA MUNDIAL,Fecha 2,,,25-11-2022
+Tunez,Australia,0,1,COPA MUNDIAL,Fecha 2,,23' M. Duke;,26-11-2022
+Polonia,Arabia Saudita,2,0,COPA MUNDIAL,Fecha 2,39' P. Zielinski; 82' R. Lewandowski;,,26-11-2022
+Francia,Dinamarca,2,1,COPA MUNDIAL,Fecha 2,61' K. Mbappe; 86' K. Mbappe;,68' A. Christensen;,26-11-2022
+Argentina,Mexico,2,0,COPA MUNDIAL,Fecha 2,64' L. Messi; 87' E. Fernandez;,,26-11-2022
+Japon,Costa Rica,0,1,COPA MUNDIAL,Fecha 2,,81' K. Fuller;,27-11-2022
+Belgica,Marruecos,0,2,COPA MUNDIAL,Fecha 2,,73' A. Sabiri; 90(+2)' Z. Aboukhlal;,27-11-2022
+Croacia,Canada,4,1,COPA MUNDIAL,Fecha 2,36' A. Kramaric; 44' M. Livaja; 70' A. Kramaric; 90(+4)' L. Majer;,2' A. Davies;,27-11-2022
+España,Alemania,1,1,COPA MUNDIAL,Fecha 2,62' A. Morata;,83' N. Fullkrug;,27-11-2022
+Camerun,Serbia,3,3,COPA MUNDIAL,Fecha 2,29' J. Castelletto; 63' V. Aboubakar; 66' E. Choupo-Moting;,45(+1)' S. Pavlovic; 45(+3)' S. Milinkovic-Savic; 53' A. Mitrovic;,28-11-2022
+Corea del Sur,Ghana,2,3,COPA MUNDIAL,Fecha 2,58' C. Gue-Sung; 61' C. Gue-Sung;,24' M. Salisu; 34' M. Kudus; 68' M. Kudus;,28-11-2022
+Brasil,Suiza,1,0,COPA MUNDIAL,Fecha 2,83' Casemiro;,,28-11-2022
+Portugal,Uruguay,2,0,COPA MUNDIAL,Fecha 2,54' B. Fernandes; 90(+3)' B. Fernandes (pen.);,,28-11-2022
+Paises Bajos,Qatar,2,0,COPA MUNDIAL,Fecha 3,26' C. Gakpo; 49' F.de Jong;,,29-11-2022
+Ecuador,Senegal,1,2,COPA MUNDIAL,Fecha 3,67' M. Caicedo;,44' I. Sarr (pen.); 70' K. Koulibaly;,29-11-2022
+Gales,Inglaterra,0,3,COPA MUNDIAL,Fecha 3,,50' M. Rashford; 51' P. Foden; 68' M. Rashford;,29-11-2022
+Iran,USA,0,1,COPA MUNDIAL,Fecha 3,,38' C. Pulisic;,29-11-2022
+Tunez,Francia,1,0,COPA MUNDIAL,Fecha 3,58' W. Khazri;,,30-11-2022
+Australia,Dinamarca,1,0,COPA MUNDIAL,Fecha 3,60' M. Leckie;,,30-11-2022
+Polonia,Argentina,0,2,COPA MUNDIAL,Fecha 3,,46' A. MacAllister; 67' J. Alvarez;,30-11-2022
+Arabia Saudita,Mexico,1,2,COPA MUNDIAL,Fecha 3,90(+5)' S.Al Dawsari;,47' H. Martin; 52' L. Chavez;,30-11-2022
+Croacia,Belgica,0,0,COPA MUNDIAL,Fecha 3,,,01-12-2022
+Canada,Marruecos,1,2,COPA MUNDIAL,Fecha 3,40' N. Aguerd (e.c.);,4' H. Ziyech; 23' Y. En-Nesyri;,01-12-2022
+Japon,España,2,1,COPA MUNDIAL,Fecha 3,48' R. Doan; 51' Ao Tanaka;,11' A. Morata;,01-12-2022
+Costa Rica,Alemania,2,4,COPA MUNDIAL,Fecha 3,58' Y. Tejeda; 70' M. Neuer (e.c.);,10' S. Gnabry; 73' K. Havertz; 85' K. Havertz; 89' N. Fullkrug;,01-12-2022
+Corea del Sur,Portugal,2,1,COPA MUNDIAL,Fecha 3,27' K. Young-Gwon; 90(+1)' H. Hee-Chan;,5' R. Horta;,02-12-2022
+Ghana,Uruguay,0,2,COPA MUNDIAL,Fecha 3,,26' G.de Arrascaeta; 32' G.de Arrascaeta;,02-12-2022
+Camerun,Brasil,1,0,COPA MUNDIAL,Fecha 3,90(+2)' V. Aboubakar;,,02-12-2022
+Serbia,Suiza,2,3,COPA MUNDIAL,Fecha 3,26' A. Mitrovic; 35' D. Vlahovic;,20' X. Shaqiri; 44' B. Embolo; 48' R. Freuler;,02-12-2022
+Paises Bajos,USA,3,1,COPA MUNDIAL,Octavos de final,10' M. Depay; 45(+1)' D. Blind; 81' D. Dumfries;,76' H. Wright;,03-12-2022
+Argentina,Australia,2,1,COPA MUNDIAL,Octavos de final,35' L. Messi; 57' J. Alvarez;,77' E. Fernandez (e.c.);,03-12-2022
+Francia,Polonia,3,1,COPA MUNDIAL,Octavos de final,44' O. Giroud; 74' K. Mbappe; 90(+1)' K. Mbappe;,90(+9)' R. Lewandowski (pen.);,04-12-2022
+Inglaterra,Senegal,3,0,COPA MUNDIAL,Octavos de final,38' J. Henderson; 45(+3)' H. Kane; 57' B. Saka;,,04-12-2022
+Japon,Croacia,1 1,1 3,COPA MUNDIAL,Octavos de final,43' D. Maeda;,55' I. Perisic;,05-12-2022
+Brasil,Corea del Sur,4,1,COPA MUNDIAL,Octavos de final,7' Vinicius; 13' Neymar (pen.); 29' Richarlison; 36' L. Paqueta;,76' P. Seung-Ho;,05-12-2022
+Marruecos,España,0 3,0 0,COPA MUNDIAL,Octavos de final,,,06-12-2022
+Portugal,Suiza,6,1,COPA MUNDIAL,Octavos de final,17' G. Ramos; 33' Pepe; 51' G. Ramos; 55' R. Guerreiro; 67' G. Ramos; 90(+2)' R. Leao;,58' M. Akanji;,06-12-2022
+Croacia,Brasil,1 4,1 2,COPA MUNDIAL,Cuartos de final,116' B. Petkovic;,106' Neymar;,09-12-2022
+Paises Bajos,Argentina,2 3,2 4,COPA MUNDIAL,Cuartos de final,83' W. Weghorst; 90(+11)' W. Weghorst;,35' N. Molina; 73' L. Messi (pen.);,09-12-2022
+Marruecos,Portugal,1,0,COPA MUNDIAL,Cuartos de final,42' Y. En-Nesyri;,,10-12-2022
+Inglaterra,Francia,1,2,COPA MUNDIAL,Cuartos de final,54' H. Kane (pen.);,17' A. Tchouameni; 78' O. Giroud;,10-12-2022
+Argentina,Croacia,3,0,COPA MUNDIAL,Semifinales,34' L. Messi (pen.); 39' J. Alvarez; 69' J. Alvarez;,,13-12-2022
+Francia,Marruecos,2,0,COPA MUNDIAL,Semifinales,5' T. Hernandez; 79' R.K. Muani;,,14-12-2022
+Croacia,Marruecos,2,1,COPA MUNDIAL,Tercer puesto,7' J. Gvardiol; 42' M. Orsic;,9' A. Dari;,17-12-2022
+Argentina,Francia,3 4,3 2,COPA MUNDIAL,Final,23' L. Messi (pen.); 36' A.Di Maria; 108' L. Messi;,80' K. Mbappe (pen.); 81' K. Mbappe; 118' K. Mbappe (pen.);,18-12-2022

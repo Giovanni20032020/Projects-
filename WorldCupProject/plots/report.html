@@ -1,0 +1,412 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Report - Model Comparison</title><style>body{font-family:Arial,Helvetica,sans-serif;margin:20px;} .grid{display:flex;flex-wrap:wrap;gap:12px;} .thumb{width:240px;border:1px solid #ccc;padding:6px;background:#fff} img{max-width:100%;height:auto;display:block;} table{border-collapse:collapse;margin-top:8px} table, th, td{border:1px solid #ddd;padding:6px}</style></head><body>
+<h1>Comparación de modelos</h1>
+<table border="1" class="dataframe table table-striped">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>MSE</th>
+      <th>R2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Regresión Lineal</th>
+      <td>0.6922</td>
+      <td>0.0716</td>
+    </tr>
+    <tr>
+      <th>Árbol de Decisión</th>
+      <td>0.6923</td>
+      <td>0.0714</td>
+    </tr>
+    <tr>
+      <th>Random Forest</th>
+      <td>0.7284</td>
+      <td>0.0231</td>
+    </tr>
+  </tbody>
+</table><h2>Resumen por selección</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>team</th>
+      <th>matches_played</th>
+      <th>goals_for</th>
+      <th>goals_against</th>
+      <th>goal_diff</th>
+      <th>avg_goals_for</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alemania</td>
+      <td>3</td>
+      <td>6</td>
+      <td>5</td>
+      <td>1</td>
+      <td>2.0000</td>
+    </tr>
+    <tr>
+      <td>Arabia Saudita</td>
+      <td>3</td>
+      <td>3</td>
+      <td>5</td>
+      <td>-2</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>Argentina</td>
+      <td>7</td>
+      <td>15</td>
+      <td>8</td>
+      <td>7</td>
+      <td>2.1429</td>
+    </tr>
+    <tr>
+      <td>Australia</td>
+      <td>4</td>
+      <td>4</td>
+      <td>6</td>
+      <td>-2</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>Belgica</td>
+      <td>3</td>
+      <td>1</td>
+      <td>2</td>
+      <td>-1</td>
+      <td>0.3333</td>
+    </tr>
+    <tr>
+      <td>Brasil</td>
+      <td>5</td>
+      <td>8</td>
+      <td>3</td>
+      <td>5</td>
+      <td>1.6000</td>
+    </tr>
+    <tr>
+      <td>Camerun</td>
+      <td>3</td>
+      <td>4</td>
+      <td>4</td>
+      <td>0</td>
+      <td>1.3333</td>
+    </tr>
+    <tr>
+      <td>Canada</td>
+      <td>3</td>
+      <td>2</td>
+      <td>7</td>
+      <td>-5</td>
+      <td>0.6667</td>
+    </tr>
+    <tr>
+      <td>Corea del Sur</td>
+      <td>4</td>
+      <td>5</td>
+      <td>8</td>
+      <td>-3</td>
+      <td>1.2500</td>
+    </tr>
+    <tr>
+      <td>Costa Rica</td>
+      <td>3</td>
+      <td>3</td>
+      <td>11</td>
+      <td>-8</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>Croacia</td>
+      <td>7</td>
+      <td>8</td>
+      <td>7</td>
+      <td>1</td>
+      <td>1.1429</td>
+    </tr>
+    <tr>
+      <td>Dinamarca</td>
+      <td>3</td>
+      <td>1</td>
+      <td>3</td>
+      <td>-2</td>
+      <td>0.3333</td>
+    </tr>
+    <tr>
+      <td>Ecuador</td>
+      <td>3</td>
+      <td>4</td>
+      <td>3</td>
+      <td>1</td>
+      <td>1.3333</td>
+    </tr>
+    <tr>
+      <td>España</td>
+      <td>4</td>
+      <td>9</td>
+      <td>3</td>
+      <td>6</td>
+      <td>2.2500</td>
+    </tr>
+    <tr>
+      <td>Francia</td>
+      <td>7</td>
+      <td>16</td>
+      <td>8</td>
+      <td>8</td>
+      <td>2.2857</td>
+    </tr>
+    <tr>
+      <td>Gales</td>
+      <td>3</td>
+      <td>1</td>
+      <td>6</td>
+      <td>-5</td>
+      <td>0.3333</td>
+    </tr>
+    <tr>
+      <td>Ghana</td>
+      <td>3</td>
+      <td>5</td>
+      <td>7</td>
+      <td>-2</td>
+      <td>1.6667</td>
+    </tr>
+    <tr>
+      <td>Inglaterra</td>
+      <td>5</td>
+      <td>13</td>
+      <td>4</td>
+      <td>9</td>
+      <td>2.6000</td>
+    </tr>
+    <tr>
+      <td>Iran</td>
+      <td>3</td>
+      <td>4</td>
+      <td>7</td>
+      <td>-3</td>
+      <td>1.3333</td>
+    </tr>
+    <tr>
+      <td>Japon</td>
+      <td>4</td>
+      <td>5</td>
+      <td>4</td>
+      <td>1</td>
+      <td>1.2500</td>
+    </tr>
+    <tr>
+      <td>Marruecos</td>
+      <td>7</td>
+      <td>6</td>
+      <td>5</td>
+      <td>1</td>
+      <td>0.8571</td>
+    </tr>
+    <tr>
+      <td>Mexico</td>
+      <td>3</td>
+      <td>2</td>
+      <td>3</td>
+      <td>-1</td>
+      <td>0.6667</td>
+    </tr>
+    <tr>
+      <td>Paises Bajos</td>
+      <td>5</td>
+      <td>10</td>
+      <td>4</td>
+      <td>6</td>
+      <td>2.0000</td>
+    </tr>
+    <tr>
+      <td>Polonia</td>
+      <td>4</td>
+      <td>3</td>
+      <td>5</td>
+      <td>-2</td>
+      <td>0.7500</td>
+    </tr>
+    <tr>
+      <td>Portugal</td>
+      <td>5</td>
+      <td>12</td>
+      <td>6</td>
+      <td>6</td>
+      <td>2.4000</td>
+    </tr>
+    <tr>
+      <td>Qatar</td>
+      <td>3</td>
+      <td>1</td>
+      <td>7</td>
+      <td>-6</td>
+      <td>0.3333</td>
+    </tr>
+    <tr>
+      <td>Senegal</td>
+      <td>4</td>
+      <td>5</td>
+      <td>7</td>
+      <td>-2</td>
+      <td>1.2500</td>
+    </tr>
+    <tr>
+      <td>Serbia</td>
+      <td>3</td>
+      <td>5</td>
+      <td>8</td>
+      <td>-3</td>
+      <td>1.6667</td>
+    </tr>
+    <tr>
+      <td>Suiza</td>
+      <td>4</td>
+      <td>5</td>
+      <td>9</td>
+      <td>-4</td>
+      <td>1.2500</td>
+    </tr>
+    <tr>
+      <td>Tunez</td>
+      <td>3</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.3333</td>
+    </tr>
+    <tr>
+      <td>USA</td>
+      <td>4</td>
+      <td>3</td>
+      <td>4</td>
+      <td>-1</td>
+      <td>0.7500</td>
+    </tr>
+    <tr>
+      <td>Uruguay</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0.6667</td>
+    </tr>
+  </tbody>
+</table><h3>Goles a favor por selección</h3><img src="team_goals.png" style="max-width:900px; height:auto; border:1px solid #ccc;"/><h2>Top goleadores</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>player</th>
+      <th>team</th>
+      <th>goals</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>K Mbappe</td>
+      <td>Francia</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>L Messi</td>
+      <td>Argentina</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>O Giroud</td>
+      <td>Francia</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>J Alvarez</td>
+      <td>Argentina</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>E Valencia</td>
+      <td>Ecuador</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>M Rashford</td>
+      <td>Inglaterra</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>C Gakpo</td>
+      <td>Paises Bajos</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>A Morata</td>
+      <td>España</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Richarlison</td>
+      <td>Brasil</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>B Saka</td>
+      <td>Inglaterra</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>G Ramos</td>
+      <td>Portugal</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>B Embolo</td>
+      <td>Suiza</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>F Torres</td>
+      <td>España</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Sal Dawsari</td>
+      <td>Arabia Saudita</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>E Fernandez</td>
+      <td>Argentina</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>R Lewandowski</td>
+      <td>Polonia</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>N Fullkrug</td>
+      <td>Alemania</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>R Leao</td>
+      <td>Portugal</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>A Kramaric</td>
+      <td>Croacia</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>C Gue-Sung</td>
+      <td>Corea del Sur</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table><h3>Top goleadores - gráfico</h3><img src="player_top_scorers.png" style="max-width:900px; height:auto; border:1px solid #ccc;"/><h2>Gráficas</h2>
+<div class="grid"><div class="thumb"><a href="Random_Forest_MSE_0.7284_R2_0.0231_real_vs_pred.png" target="_blank"><img src="Random_Forest_MSE_0.7284_R2_0.0231_real_vs_pred.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Random_Forest_MSE_0.7284_R2_0.0231_real_vs_pred.png</div></div><div class="thumb"><a href="Random_Forest_MSE_0.7284_R2_0.0231_residuals.png" target="_blank"><img src="Random_Forest_MSE_0.7284_R2_0.0231_residuals.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Random_Forest_MSE_0.7284_R2_0.0231_residuals.png</div></div><div class="thumb"><a href="Random_Forest_real_vs_pred.png" target="_blank"><img src="Random_Forest_real_vs_pred.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Random_Forest_real_vs_pred.png</div></div><div class="thumb"><a href="Random_Forest_residuals.png" target="_blank"><img src="Random_Forest_residuals.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Random_Forest_residuals.png</div></div><div class="thumb"><a href="Regresi_n_Lineal_MSE_0.6922_R2_0.0716_real_vs_pred.png" target="_blank"><img src="Regresi_n_Lineal_MSE_0.6922_R2_0.0716_real_vs_pred.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Regresi_n_Lineal_MSE_0.6922_R2_0.0716_real_vs_pred.png</div></div><div class="thumb"><a href="Regresi_n_Lineal_MSE_0.6922_R2_0.0716_residuals.png" target="_blank"><img src="Regresi_n_Lineal_MSE_0.6922_R2_0.0716_residuals.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Regresi_n_Lineal_MSE_0.6922_R2_0.0716_residuals.png</div></div><div class="thumb"><a href="Regresión_Lineal_real_vs_pred.png" target="_blank"><img src="Regresión_Lineal_real_vs_pred.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Regresión_Lineal_real_vs_pred.png</div></div><div class="thumb"><a href="Regresión_Lineal_residuals.png" target="_blank"><img src="Regresión_Lineal_residuals.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Regresión_Lineal_residuals.png</div></div><div class="thumb"><a href="_rbol_de_Decisi_n_MSE_0.6923_R2_0.0714_real_vs_pred.png" target="_blank"><img src="_rbol_de_Decisi_n_MSE_0.6923_R2_0.0714_real_vs_pred.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">_rbol_de_Decisi_n_MSE_0.6923_R2_0.0714_real_vs_pred.png</div></div><div class="thumb"><a href="_rbol_de_Decisi_n_MSE_0.6923_R2_0.0714_residuals.png" target="_blank"><img src="_rbol_de_Decisi_n_MSE_0.6923_R2_0.0714_residuals.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">_rbol_de_Decisi_n_MSE_0.6923_R2_0.0714_residuals.png</div></div><div class="thumb"><a href="player_top_scorers.png" target="_blank"><img src="player_top_scorers.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">player_top_scorers.png</div></div><div class="thumb"><a href="team_goals.png" target="_blank"><img src="team_goals.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">team_goals.png</div></div><div class="thumb"><a href="Árbol_de_Decisión_real_vs_pred.png" target="_blank"><img src="Árbol_de_Decisión_real_vs_pred.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Árbol_de_Decisión_real_vs_pred.png</div></div><div class="thumb"><a href="Árbol_de_Decisión_residuals.png" target="_blank"><img src="Árbol_de_Decisión_residuals.png"/></a><div style="font-size:12px;margin-top:6px;word-break:break-all">Árbol_de_Decisión_residuals.png</div></div></div>
+</body></html>

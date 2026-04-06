@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Desarrollador</title>
+    <meta name="description" content="Portafolio profesional y proyectos en los que he trabajado, como WorldCup Project y Joyería.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Porta<span>folio.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="inicio" class="hero fade-in">
+            <div class="container hero-content">
+                <h1>Hola, soy un <br><span class="gradient-text">Desarrollador Web</span></h1>
+                <p>Construyendo experiencias digitales increíbles, proyectos como mi sistema de Joyería y WorldCup App. Innovación en cada línea de código.</p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre-mi" class="about fade-in">
+            <div class="container">
+                <h2 class="section-title">Sobre <span>Mí</span></h2>
+                <div class="about-grid glass-panel">
+                    <div class="about-text">
+                        <p>Soy un profesional apasionado por el desarrollo web y la creación de interfaces de usuario deslumbrantes. Siempre busco aportar valor a través del código limpio, un diseño excepcional y un excelente rendimiento.</p>
+                        <p>He colaborado en diversos proyectos desde gestión de aplicaciones de Joyería hasta sistemas relacionados con la Copa del Mundo (WorldCup Project).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="proyectos" class="projects fade-in">
+            <div class="container">
+                <h2 class="section-title">Mis <span>Proyectos</span></h2>
+                <div class="projects-grid">
+                    
+                    <!-- Proyecto 1 -->
+                    <article class="project-card glass-panel group">
+                        <div class="project-img-placeholder">
+                            <span class="icon">🏆</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>WorldCup Project</h3>
+                            <p>Una aplicación dedicada al análisis o gestión de la Copa del Mundo. Interfaz dinámica y datos precisos.</p>
+                            <div class="tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JS</span>
+                            </div>
+                            <!-- El enlace apunta a la carpeta local que subiremos junta -->
+                            <a href="./WorldCupProject/" target="_blank" class="btn btn-outline">Abrir Carpeta/Proyecto</a>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2 -->
+                    <article class="project-card glass-panel group">
+                        <div class="project-img-placeholder">
+                            <span class="icon">💎</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Proyecto de Joyería</h3>
+                            <p>Sitio web elegante con catálogo de joyas, carrito de compras mediante LocalStorage, optimizado en conversiones.</p>
+                            <div class="tags">
+                                <span>Frontend</span>
+                                <span>UI/UX</span>
+                            </div>
+                            <!-- El enlace apunta a la carpeta local que subiremos junta -->
+                            <a href="./JOYERIA/" target="_blank" class="btn btn-outline">Abrir Carpeta/Proyecto</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="habilidades" class="skills fade-in">
+            <div class="container">
+                <h2 class="section-title">Mis <span>Habilidades</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-card glass-panel">
+                        <h3>Desarrollo Frontend</h3>
+                        <p>Sistemas responsivos, HTML semántico, CSS moderno (Grid/Flexbox) y JS Vanilla.</p>
+                    </div>
+                    <div class="skill-card glass-panel">
+                        <h3>Diseño UI/UX</h3>
+                        <p>Diseños "Premium", animaciones ricas fluidas, y enfoque centrado en la accesibilidad de usuario.</p>
+                    </div>
+                    <div class="skill-card glass-panel">
+                        <h3>Herramientas y Versionado</h3>
+                        <p>Git, GitHub, GitHub Pages, NPM, entornos de desarrollo local agiles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="contact fade-in">
+            <div class="container">
+                <h2 class="section-title">Ponte en <span>Contacto</span></h2>
+                <div class="contact-wrapper glass-panel">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" rows="5" placeholder="¿Cómo te puedo ayudar?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Portafolio. Construido con 🤍 y alojado en GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
