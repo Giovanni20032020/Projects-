@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stella Jewelry - Joyería Mexicana</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="LOGO.jpg" alt="Stella Jewelry logo" class="logo-img" role="img">
+      <span class="brand-name">Stella Jewelry</span>
+    </div>
+
+    <!-- Botón hamburguesa para móviles -->
+    <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">☰</button>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#colecciones">Colecciones</a></li>
+        <li><a href="#personaliza">Personaliza</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+  <button class="cart" id="cart-icon" aria-haspopup="dialog" aria-expanded="false" aria-controls="cart-popup" onclick="toggleCart()">🛒 <span id="cart-count">0</span></button>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <h1>Joyas con identidad mexicana ✨</h1>
+    <p>Un pedacito de cultura en cada pieza</p>
+  <a href="#colecciones" class="btn btn-accent cta-pulse">Ver catálogo</a>
+  </section>
+
+  <!-- CTA fijo movil -->
+  <a href="#colecciones" class="mobile-cta">Ver catálogo</a>
+
+  <!-- COLECCIONES -->
+  <section id="colecciones">
+    <h2>Colecciones</h2>
+    <div class="products">
+      <div class="product" data-name="Pulsera Acero" data-price="350" data-img="PULSERA.jpg">
+          <picture>
+            <source srcset="PULSERA-800.svg 800w, PULSERA-400.svg 400w" type="image/svg+xml">
+            <img src="PULSERA-400.svg" alt="Pulsera acero inoxidable" loading="lazy">
+          </picture>
+        <h3>Pulsera Acero</h3>
+        <p>$350 MXN</p>
+        <div class="product-actions">
+          <button class="btn small" onclick="addToCart('Pulsera Acero', 350)">Añadir</button>
+          <button class="btn small outline" onclick="openProductModal(this)">Ver</button>
+        </div>
+      </div>
+      <div class="product" data-name="Anillo Plata .925" data-price="650" data-img="ANILLO.png">
+          <picture>
+            <source srcset="ANILLO-800.svg 800w, ANILLO-400.svg 400w" type="image/svg+xml">
+            <img src="ANILLO-400.svg" alt="Anillo plata 925" loading="lazy">
+          </picture>
+        <h3>Anillo Plata .925</h3>
+        <p>$650 MXN</p>
+        <div class="product-actions">
+          <button class="btn small" onclick="addToCart('Anillo Plata', 650)">Añadir</button>
+          <button class="btn small outline" onclick="openProductModal(this)">Ver</button>
+        </div>
+      </div>
+      <div class="product" data-name="Collar Personalizado" data-price="499" data-img="COLLAR.jpg">
+          <picture>
+            <source srcset="COLLAR-800.svg 800w, COLLAR-400.svg 400w" type="image/svg+xml">
+            <img src="COLLAR-400.svg" alt="Collar personalizado" loading="lazy">
+          </picture>
+        <h3>Collar Personalizado</h3>
+        <p>$499 MXN</p>
+        <div class="product-actions">
+          <button class="btn small" onclick="addToCart('Collar Personalizado', 499)">Añadir</button>
+          <button class="btn small outline" onclick="openProductModal(this)">Ver</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL PRODUCTO -->
+  <div id="product-modal" class="product-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Cerrar" onclick="closeProductModal()">✕</button>
+      <div class="modal-image"><img src="" alt="" id="modal-img"></div>
+      <div class="modal-info">
+        <h3 id="modal-name"></h3>
+        <p id="modal-price"></p>
+        <button id="modal-add" class="btn">Añadir al carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PERSONALIZA -->
+  <section id="personaliza" class="highlight">
+    <h2>Personaliza tu pieza</h2>
+    <p>Añade iniciales, fechas o símbolos mexicanos únicos a tu joya.</p>
+    <a href="#contacto" class="btn">Solicitar personalización</a>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En Stella Jewelry creemos que cada joya cuenta una historia. 
+      Nuestras piezas están inspiradas en la cultura mexicana: cactus, flores y alebrijes,
+      elaboradas con plata .925, acero inoxidable y piedras naturales.
+    </p>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="highlight">
+    <h2>Contacto</h2>
+    <p>Instagram: <a href="https://www.instagram.com/stella.jwly/" target="_blank">@stella.jwly</a></p>
+    <p>WhatsApp: <a href="https://wa.me/5215555555555" target="_blank">Haz tu pedido aquí</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p style="margin:6px 0; font-size:0.95em">&copy; 2025 Stella Jewelry - Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- CARRITO -->
+  <div id="cart-popup" class="cart-popup">
+    <h3>Tu carrito</h3>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: $0 MXN</p>
+  <button id="checkout-button" onclick="checkout()">Finalizar compra</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

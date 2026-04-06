@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stella Jewelry | Joyería Exclusiva Mexicana</title>
+  <meta name="description"
+    content="Joyas con identidad mexicana. Piezas únicas en plata .925 y oro. Diseño artesanal con envío seguro.">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stella Jewelry | Joyería Exclusiva Mexicana">
+  <meta property="og:description" content="Joyas con identidad mexicana. Piezas únicas en plata .925 y oro.">
+  <meta property="og:image" content="/HERO.webp">
+  <meta property="og:url" content="https://stellajewelry.mx">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/LOGO.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Stella Jewelry",
+    "description": "Joyas con identidad mexicana. Piezas únicas en plata .925 y oro.",
+    "url": "https://stellajewelry.mx",
+    "logo": "https://stellajewelry.mx/LOGO.svg",
+    "slogan": "Joyería con alma",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "MX"
+    },
+    "sameAs": [
+      "https://instagram.com/stellajewelry"
+    ],
+    "priceRange": "$$",
+    "currenciesAccepted": "MXN",
+    "paymentAccepted": "Cash, Credit Card, WhatsApp"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {"@type": "Product", "position": 1, "name": "Pulsera Acero", "price": "350", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 2, "name": "Anillo Plata .925", "price": "650", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 3, "name": "Collar Esmeralda", "price": "1200", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 4, "name": "Aretes Diamante", "price": "850", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 5, "name": "Collar Personalizado", "price": "499", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 6, "name": "Brazalete Tejido Oro", "price": "780", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 7, "name": "Pendientes Perla Natural", "price": "620", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 8, "name": "Cadena Veneciana Plata", "price": "430", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 9, "name": "Anillo Sello Plata", "price": "890", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 10, "name": "Tobillera Plata .925", "price": "310", "priceCurrency": "MXN"},
+      {"@type": "Product", "position": 11, "name": "Aretes Gota Esmeralda", "price": "750", "priceCurrency": "MXN"}
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="cursor-dot" data-cursor-dot></div>
+  <div class="cursor-outline" data-cursor-outline></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">¡Añadido al carrito!</div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <img src="/LOGO.svg" alt="Stella Jewelry" class="logo-img">
+        <span class="logo-text">STELLA</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Inicio</a></li>
+        <li><a href="#collections" class="nav-link">Colecciones</a></li>
+        <li><a href="#about" class="nav-link">Nosotros</a></li>
+        <li><a href="#contact" class="nav-link">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Buscar" onclick="openSearch()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="icon-btn wishlist-btn" aria-label="Favoritos" onclick="toggleWishlist()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="wishlist-count" id="wishlist-count">0</span>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Carrito" onclick="toggleCart()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menú" onclick="toggleMobileMenu()">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#home" onclick="toggleMobileMenu()">Inicio</a></li>
+      <li><a href="#collections" onclick="toggleMobileMenu()">Colecciones</a></li>
+      <li><a href="#about" onclick="toggleMobileMenu()">Nosotros</a></li>
+      <li><a href="#contact" onclick="toggleMobileMenu()">Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-bg">
+      <div class="overlay"></div>
+      <img src="/HERO.webp" alt="Joyeria Fina" class="hero-bg-img">
+    </div>
+    <div class="hero-content container">
+      <h1 class="hero-title">Elegancia<br>Eterna</h1>
+      <p class="hero-subtitle">Descubre la belleza de la joyería artesanal mexicana.</p>
+      <a href="#collections" class="btn btn-primary">Explorar Colección</a>
+    </div>
+    <div class="scroll-indicator">
+      <span>Descubre más</span>
+      <div class="line"></div>
+    </div>
+  </header>
+
+  <!-- Collections Section -->
+  <section id="collections" class="section collections">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="overline">Nuestras Piezas</span>
+        <h2 class="section-title">Colección Exclusiva</h2>
+        <p class="section-desc">Diseños únicos que cuentan historias.</p>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="anillo">Anillos</button>
+        <button class="filter-btn" data-filter="collar">Collares</button>
+        <button class="filter-btn" data-filter="pulsera">Pulseras</button>
+        <button class="filter-btn" data-filter="aretes">Aretes</button>
+      </div>
+
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <article class="product-card fade-in" data-category="pulsera">
+          <div class="product-image-wrapper">
+            <img src="/PULSERA.webp" alt="Pulsera Acero" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Pulsera Acero', 350)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Pulsera Acero</h3>
+            <span class="product-price">$350 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Pulsera Acero', 350, 'pulsera', 'Pulsera de acero inoxidable con acabado espejo. Diseño minimalista perfecto para el día a día.', '/PULSERA.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card fade-in delay-1" data-category="anillo">
+          <div class="product-image-wrapper">
+            <img src="/ANILLO.webp" alt="Anillo Plata .925" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Anillo Plata .925', 650)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Anillo Plata .925</h3>
+            <span class="product-price">$650 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Anillo Plata .925', 650, 'anillo', 'Anillo artesanal en plata .925 con diseño único inspirado en la cultura mexicana. Perfecto para ocasiones especiales.', '/ANILLO.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card fade-in delay-2" data-category="collar" data-name="Collar Esmeralda" data-price="1200" data-description="Collar de esmeralda natural engarzada en plata .925. Una pieza que combina elegancia y tradición mexicana." data-image="/COLLAR_LUJO.webp">
+          <div class="product-image-wrapper">
+            <img src="/COLLAR_LUJO.webp" alt="Collar Esmeralda" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Collar Esmeralda', 1200)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Collar Esmeralda</h3>
+            <span class="product-price">$1,200 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Collar Esmeralda', 1200, 'collar', 'Collar de esmeralda natural engarzada en plata .925. Una pieza que combina elegancia y tradición mexicana.', '/COLLAR_LUJO.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card fade-in delay-3" data-category="aretes" data-name="Aretes Diamante" data-price="850">
+          <div class="product-image-wrapper">
+            <img src="/ARETES.webp" alt="Aretes Diamante" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Aretes Diamante', 850)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Aretes Diamante</h3>
+            <span class="product-price">$850 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Aretes Diamante', 850, 'aretes', 'Aretes con acabado en diamante. Diseño elegante que complementa cualquier outfit para ocasiones especiales.', '/ARETES.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card fade-in delay-4" data-category="collar">
+          <div class="product-image-wrapper">
+            <img src="/COLLAR.webp" alt="Collar Personalizado" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Collar Personalizado', 499)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Collar Personalizado</h3>
+            <span class="product-price">$499 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Collar Personalizado', 499, 'collar', 'Collar con posibilidad de personalización. Elige iniciales, símbolos o fechas especiales para hacerlo único.', '/COLLAR.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card fade-in" data-category="pulsera" data-name="Brazalete Tejido Oro" data-price="780">
+          <div class="product-image-wrapper">
+            <img src="/PULSERA.webp" alt="Brazalete Tejido Oro" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Brazalete Tejido Oro', 780)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Brazalete Tejido Oro</h3>
+            <span class="product-price">$780 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Brazalete Tejido Oro', 780, 'pulsera', 'Brazalete con tejido artesanal en acabado dorado. Diseño intrincado que combina tradición y modernidad.', '/PULSERA.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card fade-in delay-1" data-category="aretes" data-name="Pendientes Perla Natural" data-price="620">
+          <div class="product-image-wrapper">
+            <img src="/ARETES.webp" alt="Pendientes Perla Natural" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Pendientes Perla Natural', 620)">Añadir al
+                Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Pendientes Perla Natural</h3>
+            <span class="product-price">$620 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Pendientes Perla Natural', 620, 'aretes', 'Pendientes con perla natural de agua dulce. Brillo sutil y elegancia natural para complementar tu estilo.', '/ARETES.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card fade-in delay-2" data-category="collar" data-name="Cadena Veneciana Plata" data-price="430">
+          <div class="product-image-wrapper">
+            <img src="/COLLAR_LUJO.webp" alt="Cadena Veneciana Plata" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Cadena Veneciana Plata', 430)">Añadir al
+                Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Cadena Veneciana Plata</h3>
+            <span class="product-price">$430 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Cadena Veneciana Plata', 430, 'collar', 'Cadena estilo veneciano en plata .925. Diseño clásico con eslabones delicados que aportan sofisticación.', '/COLLAR_LUJO.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 9 -->
+        <article class="product-card fade-in delay-3" data-category="anillo" data-name="Anillo Sello Plata" data-price="890">
+          <div class="product-image-wrapper">
+            <img src="/ANILLO.webp" alt="Anillo Sello Plata" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Anillo Sello Plata', 890)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Anillo Sello Plata</h3>
+            <span class="product-price">$890 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Anillo Sello Plata', 890, 'anillo', 'Anillo sello artesanal en plata .925. Diseño único que cuenta historias y representa elegancia atemporal.', '/ANILLO.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 10 -->
+        <article class="product-card fade-in delay-4" data-category="pulsera" data-name="Tobillera Plata .925" data-price="310">
+          <div class="product-image-wrapper">
+            <img src="/PULSERA.webp" alt="Tobillera Plata .925" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Tobillera Plata .925', 310)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Tobillera Plata .925</h3>
+            <span class="product-price">$310 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Tobillera Plata .925', 310, 'pulsera', 'Tobillera artesanal en plata .925. Diseño delicado con adornos tradicionales mexicanos para complementar tu estilo.', '/PULSERA.webp')">Vista rápida</button>
+        </article>
+
+        <!-- Product 11 -->
+        <article class="product-card fade-in" data-category="aretes" data-name="Aretes Gota Esmeralda" data-price="750">
+          <div class="product-image-wrapper">
+            <img src="/ARETES.webp" alt="Aretes Gota Esmeralda" class="product-img" loading="lazy">
+            <div class="product-overlay">
+              <button class="btn btn-light" onclick="addToCart('Aretes Gota Esmeralda', 750)">Añadir al Carrito</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Aretes Gota Esmeralda</h3>
+            <span class="product-price">$750 MXN</span>
+          </div>
+          <button class="product-quick-view" onclick="openProductModal('Aretes Gota Esmeralda', 750, 'aretes', 'Aretes con piedra de esmeralda en corte gota. Diseño exclusivo que combina la riqueza del color con la elegancia mexicana.', '/ARETES.webp')">Vista rápida</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-image fade-in">
+        <img src="/COLLAR_LUJO.webp" alt="Artesanía Stella" class="feature-img" loading="lazy">
+      </div>
+      <div class="about-content fade-in delay-1">
+        <span class="overline">Sobre Nosotros</span>
+        <h2 class="section-title">Artesanía y Pasión</h2>
+        <p class="about-text">En Stella Jewelry cada pieza es creada a mano con plata .925 y materiales nobles
+          seleccionados. Nuestro diseño nace del arte mexicano, combinando tradición y elegancia contemporánea para
+          mujeres que llevan su historia con orgullo.</p>
+        <ul class="about-features">
+          <li>✦ Plata .925 certificada</li>
+          <li>✦ Diseño 100% mexicano</li>
+          <li>✦ Envío seguro a todo México</li>
+          <li>✦ Personalización disponible</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-container">
+      <div class="marquee">
+        <span>Plata .925 &nbsp; • &nbsp; Diseño Mexicano &nbsp; • &nbsp; Envío Seguro &nbsp; • &nbsp; Calidad Premium
+          &nbsp; • &nbsp; </span>
+        <span>Plata .925 &nbsp; • &nbsp; Diseño Mexicano &nbsp; • &nbsp; Envío Seguro &nbsp; • &nbsp; Calidad Premium
+          &nbsp; • &nbsp; </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: 3rem;">
+        <span class="overline">Escríbenos</span>
+        <h2 class="section-title">Hablemos</h2>
+        <p class="section-desc">¿Tienes una idea especial? Personalizamos tu joyería.</p>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-form-container fade-in">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Nombre</label>
+              <input type="text" id="name" name="name" required placeholder="Tu nombre">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="tu@email.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Cuéntanos tu idea..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+          </form>
+        </div>
+        
+        <div class="contact-info fade-in delay-1">
+          <h3>Conecta con nosotros</h3>
+          <p>Síguenos en redes sociales para ver nuestras últimas colecciones o escríbenos por WhatsApp para atención personalizada.</p>
+          <div class="contact-links-vertical">
+            <a href="https://instagram.com/stellajewelry" target="_blank" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+              Instagram
+            </a>
+            <a href="https://wa.me/525626869866" target="_blank" class="social-link whatsapp-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>STELLA</h3>
+        <p>Joyería con alma.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Envíos</a>
+      </div>
+      <div class="footer-copy">
+        &copy; 2025 Stella Jewelry. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="product-modal" id="product-modal">
+    <div class="modal-overlay" onclick="closeProductModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeProductModal()">✕</button>
+      <div class="modal-grid">
+        <div class="modal-gallery">
+          <div class="gallery-main">
+            <img src="" alt="" id="modal-main-image" loading="lazy">
+          </div>
+          <div class="gallery-thumbs" id="gallery-thumbs"></div>
+        </div>
+        <div class="modal-details">
+          <span class="overline" id="modal-category">Categoría</span>
+          <h2 class="modal-title" id="modal-title">Nombre del Producto</h2>
+          <p class="modal-price" id="modal-price">$0 MXN</p>
+          <p class="modal-description" id="modal-description">Descripción del producto.</p>
+          <div class="modal-features">
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Plata .925 certificada</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Diseño mexicano artesanal</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Envío seguro incluido</span>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button class="btn btn-primary btn-block" id="modal-add-cart">Añadir al Carrito</button>
+            <button class="btn btn-wishlist" id="modal-wishlist" aria-label="Añadir a favoritos">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Sidebar -->
+  <div class="wishlist-sidebar" id="wishlist-sidebar">
+    <div class="wishlist-header">
+      <h3>Tus Favoritos</h3>
+      <button class="close-wishlist" onclick="toggleWishlist()">✕</button>
+    </div>
+    <div class="wishlist-items" id="wishlist-items">
+      <div class="empty-wishlist-msg">Tu lista de favoritos está vacía.</div>
+    </div>
+  </div>
+  <div class="wishlist-overlay" onclick="toggleWishlist()"></div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="search-modal">
+    <div class="search-container">
+      <button class="search-close" onclick="closeSearch()">✕</button>
+      <div class="search-input-wrapper">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="search-input" placeholder="Buscar joyas..." autocomplete="off">
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Tu Bolsa</h3>
+      <button class="close-cart" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <div class="empty-cart-msg">Tu bolsa está vacía.</div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-price">$0 MXN</span>
+      </div>
+      <button class="btn btn-primary btn-block" onclick="checkout()">Proceder al Pago</button>
+    </div>
+  </div>
+  <div class="cart-overlay" onclick="toggleCart()"></div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>

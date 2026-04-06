@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#fff5f3"/>
+  <rect x="24" y="24" width="752" height="552" rx="16" fill="#fff" stroke="#f2a19a" stroke-width="3"/>
+  <g fill="#b71c1c" font-family="Segoe UI, Arial, sans-serif">
+    <text x="50%" y="48%" font-size="54" font-weight="800" text-anchor="middle">Pulsera</text>
+    <text x="50%" y="64%" font-size="28" text-anchor="middle">Acero — $350 MXN</text>
+  </g>
+</svg>

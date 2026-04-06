@@ -1,0 +1,229 @@
+:root{
+  --primary:#e53935; /* rojo más vivo */
+  --accent:#ff7043; /* naranja más saturado */
+  --muted:#fff7f6;
+  --dark:#111;
+  --btn-bg:#2b2b2b;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--muted);
+  color: #333;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 36px; /* más alto */
+  background: linear-gradient(90deg,var(--primary), #b71c1c 60%);
+  color: white;
+}
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header .logo-img {
+  height: 92px; /* logo más grande */
+  width: auto;
+  display: block;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.95);
+  padding: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.logo-circle{ transform-origin: center; transition: transform 220ms ease; }
+.logo-img:hover .logo-circle{ transform: scale(1.06); }
+
+/* pequeña animación continua suave */
+.logo-img .logo-circle{ animation: pulse 3.5s ease-in-out infinite; }
+@keyframes pulse{
+  0%{ transform: scale(1) }
+  50%{ transform: scale(1.03) }
+  100%{ transform: scale(1) }
+}
+header .brand-name {
+  font-size: 1.25em;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #fff;
+}
+
+.menu-toggle{
+  display:none;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.5em;
+}
+
+.main-nav ul{
+  list-style:none;
+  display:flex;
+  gap:18px;
+  margin:0;
+  padding:0;
+}
+.main-nav a{ color: white; text-decoration:none; font-weight:700 }
+
+.cart{ font-size:1.1em; }
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+nav li {
+  margin: 0 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.hero {
+  text-align: center;
+  padding: 110px 20px; /* hero más grande */
+  background: linear-gradient(180deg, rgba(229,57,53,1), rgba(255,112,67,0.95));
+  color: white;
+}
+.hero h1 {
+  font-size: 2.4em; /* más grande y llamativo */
+  text-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  background: var(--btn-bg);
+  color: white;
+  border-radius: 5px;
+  margin-top: 15px;
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.btn:hover{ transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,0.12) }
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.product {
+  background: linear-gradient(180deg,#fff,#fff6f5);
+  border-radius: 12px;
+  padding: 12px; /* más compacto */
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(183,28,28,0.08);
+}
+.product img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product{
+  position: relative;
+  overflow: hidden;
+}
+
+.product::after{
+  content: '';
+  position: absolute;
+  left:0; right:0; top:0; bottom:0;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(183,28,28,0.04) 100%);
+  pointer-events: none;
+}
+
+.product-actions{ display:flex; justify-content:center; gap:8px; margin-top:12px }
+.btn.small{ padding:6px 10px; font-size:0.9em }
+.btn.outline{ background: transparent; color: var(--primary); border: 2px solid var(--primary) }
+
+/* Hover llamativo en el producto */
+.product:hover{ transform: translateY(-6px) scale(1.01); box-shadow: 0 18px 40px rgba(183,28,28,0.12); transition: transform 240ms ease, box-shadow 240ms ease }
+.product h3{ margin: 8px 0 6px; font-size: 1.02rem }
+.product p{ margin: 0; color: #7b1b1b; font-weight:700 }
+
+/* CTA pulsante */
+.cta-pulse{ animation: pulse-cta 1600ms infinite; box-shadow: 0 8px 18px rgba(255,138,101,0.12) }
+@keyframes pulse-cta{ 0%{ transform: translateY(0) } 50%{ transform: translateY(-4px) } 100%{ transform: translateY(0) } }
+
+/* Modal styles */
+.product-modal{ display:none; position:fixed; left:0; top:0; right:0; bottom:0; background: rgba(0,0,0,0.5); align-items:center; justify-content:center; z-index:2000 }
+.product-modal[aria-hidden="false"]{ display:flex }
+.modal-content{ background:linear-gradient(90deg,#fff8f6,#fff); width:92%; max-width:820px; border-radius:12px; display:flex; gap:18px; padding:14px; align-items:center }
+.modal-image img{ width:360px; max-width:42vw; height:auto; border-radius:8px }
+.modal-info{ flex:1 }
+.modal-close{ position:absolute; right:18px; top:18px; background:transparent; border:none; font-size:1.2em }
+
+@media (max-width:700px){
+  .modal-content{ flex-direction:column }
+  .modal-image img{ width:100%; max-width:100%; }
+}
+
+/* Responsive: tamaño del logo en pantallas pequeñas */
+@media (max-width: 600px) {
+  header {
+    padding: 12px 16px;
+  }
+  header .logo-img {
+    height: 56px;
+    padding: 4px;
+  }
+  nav ul {
+    display: none; /* simplificación para móviles, se puede agregar menu hamburguesa */
+  }
+}
+.highlight {
+  background: #fbe9e7;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Estilos para enlaces y botones accent */
+.btn-accent{ background: linear-gradient(90deg,var(--accent), #ff5722); color: white; font-weight:800; box-shadow: 0 8px 24px rgba(255,112,67,0.18) }
+
+/* Menu responsive */
+@media (max-width: 900px){
+  .menu-toggle{ display:block }
+  .main-nav{ position: absolute; left: 0; right: 0; top: 74px; background: linear-gradient(180deg, rgba(183,28,28,0.98), rgba(123,27,27,0.95)); display:none; padding:12px 0 }
+  .main-nav{ transition: max-height 240ms ease, opacity 180ms ease; overflow:hidden; max-height:0; opacity:0 }
+  .main-nav.open{ display:block; max-height:400px; opacity:1 }
+  .main-nav ul{ flex-direction:column; align-items:center; gap:12px }
+}
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+.cart {
+  cursor: pointer;
+}
+.cart-popup {
+  display: none;
+  position: fixed;
+  right: 20px;
+  top: 80px;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 10px;
+}
+.cart-popup{ transition: transform 180ms ease, opacity 180ms ease }
+
+/* focus visible para accesibilidad */
+*:focus{ outline: none }
+*:focus-visible{ outline: 3px solid rgba(255,138,101,0.9); outline-offset: 3px }
+
+.menu-toggle:focus-visible, .cart:focus-visible, .btn:focus-visible{ box-shadow: 0 0 0 4px rgba(255,138,101,0.12) }
+.cart-popup h3 {
+  margin-top: 0;
+}
